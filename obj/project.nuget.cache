@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "yK8AlssanWP6rlOg3KbRx1rVOQNTiZiznfEds2xEtsG0s+M1ErY1MXEY9h//exhLAr+rXY9gYBWs3dmc+MZZug==",
+  "success": true,
+  "projectFilePath": "/Users/nandhu/Desktop/task 1 navanala technologies/LibraryManagementSystem.csproj",
+  "expectedPackageFiles": [
+    "/Users/nandhu/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/nandhu/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/nandhu/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
